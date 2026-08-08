@@ -15,30 +15,16 @@ class DatabaseSeeder extends Seeder
     {
         $admins = [
             [
-                'name' => 'Ibrahim Bader',
-                'email' => 'ibrahimbader@gmail.com',
-                'password' => 'ibrahim123',
+                'name' => 'bahaa naser',
+                'email' => 'bahaa@gmail.com',
+                'password' => 'bahaa123',
             ],
-            [
-                'name' => 'Anas Alshanti',
-                'email' => 'anasalshanti@gmail.com',
-                'password' => 'anas123',
+             [
+                'name' => 'admin',
+                'email' => 'admin@gmail.com',
+                'password' => 'admin123',
             ],
-            [
-                'name' => 'Abdallah Alzaeem',
-                'email' => 'abdallahalzaeem@gmail.com',
-                'password' => 'abdallaha123',
-            ],
-            [
-                'name' => 'Ayah Hisham',
-                'email' => 'ayahhisham@gmail.com',
-                'password' => 'ayah123',
-            ],
-            [
-                'name' => 'Sara Khalil',
-                'email' => 'sarakhalil@gmail.com',
-                'password' => 'sara123',
-            ],
+            
         ];
 
         foreach ($admins as $admin) {
